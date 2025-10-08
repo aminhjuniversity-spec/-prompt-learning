@@ -64,13 +64,13 @@ ADAPTIVE_SKIN_IMAGENET_TEMPLATES = [
     "a cropped dermoscopic view of the {}."
 ]
 
-IMAGENET_TEMPLATES_SELECT = [
-    "itap of a {}.",
+ADAPTIVE_SKIN_IMAGENET_TEMPLATES_SELECT = [
+    "a close-up photo of a {}.",
     "a bad photo of the {}.",
-    "a origami {}.",
+    "a dermoscopic photo of the {}.",
     "a photo of the large {}.",
-    "a {} in a video game.",
-    "art of the {}.",
+    "a clinical photo of the {}.",
+    "a magnified view of the {}.",
     "a photo of the small {}.",
 ]
 
