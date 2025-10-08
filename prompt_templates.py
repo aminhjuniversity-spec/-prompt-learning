@@ -1,4 +1,4 @@
-# source: https://github.com/openai/CLIP/blob/main/notebooks/Prompt_Engineering_for_ImageNet.ipynb
+
 
 CUSTOM_TEMPLATES = {
     "PH2": "a dermatological photo of a skin lesion classified as {}.",
